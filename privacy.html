@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy — Paparazzi Reports Downloader</title>
+<style>body{font:1rem/1.6 system-ui,sans-serif;color:#202b33;background:#fff;margin:0}main{max-width:46rem;margin:auto;padding:2rem 1.25rem}h1,h2{line-height:1.25}a{color:#0b4b80;text-underline-offset:.14em}</style>
+</head>
+<body><main>
+<h1>Privacy policy — Paparazzi Reports Downloader</h1>
+<p>This policy describes the intended operation of the private Paparazzi Reports Downloader. It applies to the downloader and this information website.</p>
+<p><strong>Purpose and data.</strong> At the owner's direction, the downloader obtains operational Excel reports from Simphony and saves them in the owner's designated Google Drive folder. Reports may contain business, transaction and employee information. The Drive integration reads account and file metadata needed to identify the destination, avoid conflicting files and verify transfers, including filenames, identifiers, sizes and checksums.</p>
+<p><strong>Google permission.</strong> The existing rclone integration uses Google's full Drive scope, which technically permits viewing and managing files in the authorized account. The configured downloader uses only the designated Reports folder for this task. That folder configuration is an application setting, not a Google-enforced restriction of the OAuth scope. The downloader does not request Gmail access or change file-sharing permissions.</p>
+<p><strong>Processing and storage.</strong> Google Drive stores the delivered files. GitHub Actions runs the private scheduled workflow and temporarily processes downloads on its runner. OAuth configuration is held as a private GitHub Actions secret and used in runner-local configuration; it is not published in source code or on this website. The workflow retains validation metadata such as names, dates, sizes, hashes and outcomes, not raw report spreadsheets, as its normal evidence artifacts. Those artifacts are configured for 30-day retention; other private logs follow the GitHub repository's retention settings.</p>
+<p><strong>Retention and control.</strong> Delivered reports remain in the owner's Drive until the owner removes them. The scheduled downloader does not delete or replace conflicting destination files. The owner can revoke this application's Google access in Google Account settings and remove its GitHub connection secret to stop future access. Revoking access does not itself delete existing reports. Contact support for questions about retained workflow evidence or deletion requests.</p>
+<p><strong>Use and sharing.</strong> The downloader uses data only for the owner-requested report delivery and its verification. It does not sell data, use it for advertising or train an AI model on it. Google and GitHub process data as the storage and execution providers for this operation under their own terms and policies. The scheduled downloader is deterministic software, not an AI chat service.</p>
+<p><strong>This website.</strong> These information pages contain no report data, analytics scripts, forms or sign-in controls. The hosting provider may retain ordinary access/security logs, including visitor IP addresses, under its own privacy policy.</p>
+<p>Support and privacy contact: <a href="mailto:stefbeograd@gmail.com">stefbeograd@gmail.com</a>.</p>
+</main></body>
+</html>
